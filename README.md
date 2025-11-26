@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Design Patterns in Java
 
 A comprehensive collection of design patterns implemented in Java, covering all major creational, structural, and behavioral patterns.
@@ -31,3 +32,7 @@ This repository is ideal for:
 Feel free to fork, submit issues, or contribute enhancements to improve this collection!
 
 ⭐ **Star this repo if you find it useful!**
+=======
+# LLD
+Resource to learn low level System Design
+>>>>>>> 93d81577859c40b1a605dac96ab5002bf7c1412d
